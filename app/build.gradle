@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'ru.tomilino.weatherstation'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "ru.tomilino.weatherstation"
+        minSdk 30
+        targetSdk 35
+        versionCode 42
+        versionName "4.2"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.work:work-runtime:2.10.1'
+}

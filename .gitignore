@@ -1,0 +1,47 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local Android SDK
+local.properties
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# APK and application bundles
+*.apk
+*.aab
+*.ap_
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Local secrets
+.env
+.env.*
+secrets.properties
+
+# Backup files
+Backup_*/
+weather_widget_backup*.xml
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# Gradle Wrapper must be included
+!gradle/wrapper/gradle-wrapper.jar
